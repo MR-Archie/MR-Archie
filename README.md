@@ -1,7 +1,7 @@
 ![logo](https://as1.ftcdn.net/v2/jpg/02/21/97/86/1000_F_221978639_EyPBA9tuscYhW6rhaO5EiVzdG8hvQSgV.jpg)
 
 <h1 align="center">Hi 👋, I'm Archisman Mandal</h1>
-<h3 align="center">Programmer Analyst Trainee at CTS - Kolkata,India</h3>
+<h3 align="center">Software Developer at CTS - Kolkata,India</h3>
 
 <img align="right" alt="coding" width="350" src="https://media.tenor.com/ITc1hNBSH_wAAAAM/coding-typing.gif">
 
