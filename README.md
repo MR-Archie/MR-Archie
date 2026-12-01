@@ -9,7 +9,7 @@
 
 <p align="left"> <a href="https://twitter.com/an_archie14" target="blank"><img src="https://img.shields.io/twitter/follow/an_archie14?logo=twitter&style=for-the-badge" alt="an_archie14" /></a> </p>
 
-💼 **Programmer Analyst Trainee at CTS || Java Backend Developer || Microservices || Spring Boot || React**
+💼 **Software Developer at CTS || Java Backend Developer || Microservices || Spring Boot || React**
 
 I am a Software Developer currently working as a Programmer Analyst Trainee at Cognizant, with a strong foundation in backend development, microservices architecture, and secure API design. I hold a B.Tech in Information Technology from RCC Institute of Information Technology and I’m passionate about building high-performance and scalable software solutions.
 
